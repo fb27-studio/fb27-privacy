@@ -16,7 +16,7 @@ nav a{margin-right:12px}hr{margin:2.5rem 0}
 
 <section id="uk" lang="uk">
 <h1>Football Business 27: Політика приватності</h1>
-<p>Остання зміна: 12 листопада 2026.</p>
+<p>Остання зміна: 7 грудня 2026.</p>
 
 <h2>1. Хто відповідає за дані</h2>
 <p>Розробник застосунку: Denys R. (Denys R. Studio), Польща. Зв’язок із питань приватності: <a href="mailto:dlarokstar2@gmail.com">dlarokstar2@gmail.com</a>. Застосунок діє за правилами GDPR.</p>
@@ -27,14 +27,14 @@ nav a{margin-right:12px}hr{margin:2.5rem 0}
 <h2>3. Що зберігається на пристрої</h2>
 <ul>
 <li>Збереження кар’єри, налаштування гри й вигаданий профіль тренера (імена, зовнішність, вигадані родинні події). Це ігрові дані, а не ваші особисті; вони не передаються нам.</li>
-<li>Файл налаштувань приватності (ваша відповідь про згоду, частота сповіщень) і службовий файл статистики використання (час першого запуску й останнього виходу).</li>
+<li>Файл налаштувань приватності (ваша відповідь про згоду, частота сповіщень) і службовий файл статистики використання (час першого запуску й останнього виходу) і файл нагадувань: час ваших запусків і гри за останні два тижні, щоб надсилати нагадування у звичну для вас годину. Він не передається нам.</li>
 </ul>
 <p>Ці дані видаляються, коли ви видаляєте застосунок або очищаєте його дані в налаштуваннях Android.</p>
 
 <h2>4. Анонімна аналітика (Firebase Analytics), лише за згодою</h2>
 <p>При першому запуску застосунок питає, чи дозволяєте ви анонімну статистику. Якщо ні, збір вимкнений і жодні події не надсилаються. Якщо так, ми використовуємо Google Firebase Analytics і Firebase Crashlytics (постачальник: Google Ireland Limited / Google LLC) і отримуємо:</p>
 <ul>
-<li>події гри: перший запуск, початок і кінець сесії та її тривалість, створення тренера, початок кар’єри (кількість ліг), завантаження збереження, перший і наступні матчі, кінець сезону (номер сезону), відкриття екрана спонсорів і відповіді на пропозиції, а також назви екранів, які ви відкриваєте (щоб бачити, де гравці кидають гру);</li>
+<li>події гри: перший запуск, початок і кінець сесії та її тривалість, створення тренера, початок кар’єри (кількість ліг), завантаження збереження, перший і наступні матчі, кінець сезону (номер сезону), відкриття екрана спонсорів і відповіді на пропозиції, планування й відкриття нагадувань (тема нагадування, наприклад «пропозиція за гравця», і через скільки годин після виходу його відкрили), дозвіл на сповіщення та їх налаштування, а також назви екранів, які ви відкриваєте (щоб бачити, де гравці кидають гру);</li>
 <li>звіти про збої застосунку (Crashlytics): тип помилки, стек викликів, версія застосунку, модель і версія Android, стан пристрою в момент збою;</li>
 <li>до кожної події: місцеву годину й день тижня, зсув часового поясу, мову пристрою;</li>
 <li>дані, які Firebase збирає автоматично: анонімний ідентифікатор екземпляра застосунку, модель і версію Android, версію застосунку, приблизну країну за IP-адресою.</li>
@@ -43,7 +43,7 @@ nav a{margin-right:12px}hr{margin:2.5rem 0}
 <p>Правова підстава: ваша згода (ст. 6(1)(a) GDPR). Ви можете відкликати її будь-коли: «Налаштування → Приватність і сповіщення»; збір зупиняється одразу. Дані зберігаються у Firebase протягом терміну, заданого в нашому проєкті (до 14 місяців), і використовуються лише щоб розуміти, як грають і де гра ламається. Google може обробляти дані за межами ЄС на основі стандартних договірних застережень; докладніше: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
 <h2>5. Сповіщення</h2>
-<p>Застосунок надсилає лише <strong>локальні</strong> сповіщення про матчі, листи й трансфери. Їх планує сам пристрій; серверів сповіщень і Firebase Cloud Messaging ми не використовуємо. Сповіщення з’являються лише з вашого дозволу, є тихі години (22:00–09:00) і ліміт на день. Щоб відновити нагадування після перезавантаження телефона, застосунок має дозвіл на запуск після завантаження системи (RECEIVE_BOOT_COMPLETED). Вимкнути їх можна в налаштуваннях гри чи Android.</p>
+<p>Застосунок надсилає лише <strong>локальні</strong> сповіщення про матчі, листи й трансфери. Їх планує сам пристрій; серверів сповіщень і Firebase Cloud Messaging ми не використовуємо. Сповіщення з’являються лише з вашого дозволу, є тихі години (22:00–09:00) і ліміт на день. Щоб відновити нагадування після перезавантаження телефона, застосунок має дозвіл на запуск після завантаження системи (RECEIVE_BOOT_COMPLETED). Вимкнути їх можна в налаштуваннях гри чи Android. Текст нагадування складається на пристрої зі стану вашої кар’єри (наприклад, пропозиція без відповіді чи наступний суперник). Приблизно 10% пристроїв випадково не отримують нагадувань: так ми перевіряємо, чи вони справді корисні, а не набридають (за згодою на аналітику ця група передається як властивість <code>push_group</code>).</p>
 
 <h2>6. Інтернет і реклама</h2>
 <p>Для гри інтернет не потрібен. Він використовується лише для аналітики, якщо ви її дозволили. Зараз у застосунку немає реклами й вбудованих покупок. Якщо вони з’являться, ми оновимо цю політику й, де потрібно, запитаємо згоду до початку збору відповідних даних.</p>
@@ -65,7 +65,7 @@ nav a{margin-right:12px}hr{margin:2.5rem 0}
 
 <section id="en" lang="en">
 <h1>Football Business 27: Privacy Policy</h1>
-<p>Last updated: 12 November 2026.</p>
+<p>Last updated: 7 December 2026.</p>
 
 <h2>1. Who is responsible</h2>
 <p>App developer: Denys R. (Denys R. Studio), Poland. Privacy contact: <a href="mailto:dlarokstar2@gmail.com">dlarokstar2@gmail.com</a>. The app follows the GDPR.</p>
@@ -76,14 +76,14 @@ nav a{margin-right:12px}hr{margin:2.5rem 0}
 <h2>3. What is stored on your device</h2>
 <ul>
 <li>Career saves, game settings and a fictional manager profile (names, appearance, fictional family events). This is game data, not your personal data, and it is not sent to us.</li>
-<li>A privacy settings file (your consent answer, notification frequency) and a small usage-state file (first launch time, last exit time).</li>
+<li>A privacy settings file (your consent answer, notification frequency) and a small usage-state file (first launch time, last exit time), and a reminders file: your launch and play times over the last two weeks, used to send reminders at the hour you usually play. It is never sent to us.</li>
 </ul>
 <p>It is deleted when you uninstall the app or clear its data in Android settings.</p>
 
 <h2>4. Anonymous analytics (Firebase Analytics), consent only</h2>
 <p>On first launch the app asks whether you allow anonymous statistics. If you decline, collection is disabled and no events are sent. If you accept, we use Google Firebase Analytics and Firebase Crashlytics (provider: Google Ireland Limited / Google LLC) and receive:</p>
 <ul>
-<li>game events: first launch, session start and end and its duration, manager creation, career start (number of leagues), save loading, first and later matches, season end (season number), opening the sponsors screen and answers to offers, plus the names of the screens you open (to see where players quit);</li>
+<li>game events: first launch, session start and end and its duration, manager creation, career start (number of leagues), save loading, first and later matches, season end (season number), opening the sponsors screen and answers to offers, reminder scheduling and opens (the reminder topic, e.g. "offer for a player", and how many hours after leaving it was opened), notification permission and settings, plus the names of the screens you open (to see where players quit);</li>
 <li>app crash reports (Crashlytics): error type, stack trace, app version, Android model and version, device state at the time of the crash;</li>
 <li>with each event: local hour and weekday, time zone offset, device language;</li>
 <li>data Firebase collects automatically: an anonymous app-instance ID, Android model and version, app version, approximate country derived from the IP address.</li>
@@ -92,7 +92,7 @@ nav a{margin-right:12px}hr{margin:2.5rem 0}
 <p>Legal basis: your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time in "Settings → Privacy and notifications"; collection stops immediately. Data is kept in Firebase for the retention period configured in our project (up to 14 months) and used only to understand how the game is played and where it breaks. Google may process data outside the EU under standard contractual clauses; see <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
 <h2>5. Notifications</h2>
-<p>The app sends only <strong>local</strong> notifications about matches, mail and transfers, scheduled by the device itself. We use no push server or Firebase Cloud Messaging. Notifications appear only with your permission, with quiet hours (22:00–09:00) and a daily limit. The app holds the boot-completed permission (RECEIVE_BOOT_COMPLETED) to restore reminders after a phone restart. You can turn them off in the game or in Android settings.</p>
+<p>The app sends only <strong>local</strong> notifications about matches, mail and transfers, scheduled by the device itself. We use no push server or Firebase Cloud Messaging. Notifications appear only with your permission, with quiet hours (22:00–09:00) and a daily limit. The app holds the boot-completed permission (RECEIVE_BOOT_COMPLETED) to restore reminders after a phone restart. You can turn them off in the game or in Android settings. Reminder text is built on the device from the state of your career (for example an unanswered offer or the next opponent). About 10% of devices are randomly given no reminders so we can check that reminders actually help rather than annoy (with analytics consent this group is sent as the <code>push_group</code> property).</p>
 
 <h2>6. Internet and ads</h2>
 <p>The game does not need internet. It is used only for analytics, if you allowed it. The app currently has no ads or in-app purchases. If they appear, we will update this policy and, where required, ask for consent before any related data is collected.</p>
